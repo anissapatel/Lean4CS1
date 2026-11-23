@@ -537,3 +537,21 @@ def treeFoldr {α β : Type} (f : α → β → β) (z : β) : MyTree α → β
 --verification is pretty much solved but validation is not
 --henry petrosky wrote engineering books, design paradigms - the principle of engineers is the make sure you avoid failures that will cause harm to the public
 --
+/-! @@@
+# November 23 Notes:
+@@@ -/
+
+--set theory and sets in lean
+-- when you have a generalized function you can specify the input and apply it directly to the definition
+-- so fun x is the genreralized and then => x ∈ {1, 2, 3} and so you can say fun 3 and insert 3 like 3 ∈ {1, 2, 3} and this is a proposition
+-- M 3 is the proposition that 3 is in the set {1, 2, 3} (where M is the set)
+-- if you need to represent the set as a predicate that takes an x that yeilds the proposition that x is in the set (x is 1 or 2 or 3)
+-- a function from values to propositions, indicating whether the value is in the set
+-- a predicate is fun x => x ∈ {3, 4, 5} (x = 3 or x = 4 or x = 5)
+-- this is how we can use predicates to represent sets
+-- everything to prove in set logic can be expressed using predicates
+-- you can't encode all things, you can have computable representations of sets, but if you have an infinite set, you can't represent it explicitly as a list of elements
+-- predicate: function from alpha to prop α → Prop
+-- 3 ∈ S desugars to S 3
+-- apply the membership predicate to the element to check if it is in the set
+--
