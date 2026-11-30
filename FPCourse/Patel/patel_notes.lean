@@ -555,3 +555,15 @@ def treeFoldr {α β : Type} (f : α → β → β) (z : β) : MyTree α → β
 -- 3 ∈ S desugars to S 3
 -- apply the membership predicate to the element to check if it is in the set
 --
+
+/-! @@@
+# November 30 Notes:
+@@@ -/
+
+--in set theory:
+-- first order logic is used to express statements about sets and their elements
+-- prop logic is used to express statements about propositions and their relationships
+-- model and checkers are used to verify the correctness of logical statements and proofs
+--a field has addition, subtraction, multiplication, and division operations that satisfy certain axioms, and 0 and 1 as the additive and multiplicative identities respectively
+--a finite field is a field with a finite number of elements
+--an example of a finitie field is the set of integers modulo a prime number, such as the integers modulo 5, which form a field with addition, subtraction, multiplication, and division operations defined modulo 5
