@@ -567,3 +567,21 @@ def treeFoldr {α β : Type} (f : α → β → β) (z : β) : MyTree α → β
 --a field has addition, subtraction, multiplication, and division operations that satisfy certain axioms, and 0 and 1 as the additive and multiplicative identities respectively
 --a finite field is a field with a finite number of elements
 --an example of a finitie field is the set of integers modulo a prime number, such as the integers modulo 5, which form a field with addition, subtraction, multiplication, and division operations defined modulo 5
+
+/-! @@@
+# December 2 Notes:
+@@@ -/
+
+--Relations
+-- s ∩ t is two predicates combined to a bigger predicate
+-- a set of objects in the type universe is empty if no element represents it
+-- represents sets as predicates where ∩ → ∧ , ∪ → ∨, and complement → ¬
+-- given the set of string ⨯ Nat set (where this set is all pairs of any string and any Nat)
+  -- a binary relation for this is the power set, which contains all possible subsets of the set of string ⨯ Nat pairs
+-- a predicate the set of triples that represent the lengths of right trianlges
+  -- fun x y z => x^2 + y^2 = z^2
+-- the predicate that picks out all strings of length 5
+  -- fun s => s.length = 5
+  -- the proposition with s.length = 6 is 6 = 5 and there is no proof of that
+--just like ¬ (p ∧ q) <=> ¬ p ∨ ¬ q same as (p ∪ q)ᶜ <=> pᶜ ∩ qᶜ in set theory
+--
