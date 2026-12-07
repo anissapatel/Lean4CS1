@@ -585,3 +585,13 @@ def treeFoldr {α β : Type} (f : α → β → β) (z : β) : MyTree α → β
   -- the proposition with s.length = 6 is 6 = 5 and there is no proof of that
 --just like ¬ (p ∧ q) <=> ¬ p ∨ ¬ q same as (p ∪ q)ᶜ <=> pᶜ ∩ qᶜ in set theory
 --
+
+/-! @@@
+# December 7 Notes:
+@@@ -/
+
+--can you read basic lean specifications
+--, r a b == say if
+--translate into English what does it mean asym and antisym
+--for every relation a and b, if a and b are related then b and a are not related
+--equivalence relation reduces terms to it's simplest form, representive an equivalence class and all elements in that class are considered equivalent
